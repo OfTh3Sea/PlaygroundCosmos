@@ -1,3 +1,4 @@
+<img width="4480" height="2640" alt="cosmic_playground_poster" src="https://github.com/user-attachments/assets/3322a04e-5f0f-40d8-adc4-1f4236f5cd8c" />
 # 🛝 The Cosmic Playground
 
 > *Everything in astrology explained as kids on a playground — simple, fun, and surprisingly accurate.*
