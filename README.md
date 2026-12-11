@@ -95,3 +95,8 @@ Astrology students, practitioners, curious beginners, and anyone who's ever want
 ---
 
 *✦ The stars don't define you — they describe you ✦*
+
+## Built with
+
+HTML, CSS, and JavaScript in a single file, playable in the browser. Designed and directed by Merissa Fisher, built with AI assistance (Claude).
+
